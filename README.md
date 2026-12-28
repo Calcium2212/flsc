@@ -4,6 +4,10 @@
   <a href="https://github.com/Calcium2212/flsc/releases/latest/download/FLSC-Installer-Windows.exe"><img src="pictures/download-windows.png" width="300" alt="Download for Windows 10 or 11"></a>
   &nbsp;
   <a href="https://github.com/Calcium2212/flsc/releases/latest/download/FLSC-Installer-Mac.zip"><img src="pictures/download-mac.png" width="300" alt="Download for Mac, macOS 14 or newer"></a>
+  <br>
+  <img src="pictures/blank.png" width="300" height="1" alt="">
+  &nbsp;
+  <a href="#opening-it-on-a-mac-the-first-time"><picture><source media="(prefers-color-scheme: dark)" srcset="pictures/mac-steps-dark.png"><img src="pictures/mac-steps-light.png" width="300" alt="Your Mac blocks it the first time. 1. Click Done, not Move to Trash. 2. Open System Settings, then Privacy and Security. 3. Scroll down, click Open Anyway."></picture></a>
 </p>
 
 <p align="center"><b>FLSC was made with <a href="https://claude.com">Claude</a>. That is why it is completely free, and always will be.</b><br>No price. No trial. No account. No ads.</p>
@@ -57,8 +61,21 @@ Songs you make on one open on the other. And if you like it bright, there is a l
 
 Open the installer. It finds the newest FLSC, puts it in place and starts it. When there is a new version, FLSC tells you, and you choose **Install now** or **Install later**.
 
-- **Windows shows "Windows protected your PC"?** It does that for new apps without a paid certificate. Click **More info**, then **Run anyway**.
-- **Your Mac says it cannot check the app?** Open **System Settings > Privacy & Security** and click **Open Anyway**.
+### Opening it on a Mac the first time
+
+<p align="center"><img src="pictures/mac-first-time.png" width="880" alt="Click Done, open Privacy and Security in System Settings, then scroll down and click Open Anyway"></p>
+
+FLSC has no paid Apple certificate, so your Mac blocks the installer until you allow it yourself:
+
+1. Open **Install FLSC**. Your Mac says it was not opened. Click **Done**, not *Move to Trash*.
+2. Open **System Settings**, click **Privacy & Security** and scroll down to **Security**.
+3. Click **Open Anyway** and enter your Mac's password. The button is there for about an hour after step 1.
+
+Apple describes the same steps [in its Mac guide](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac).
+
+### If Windows shows "Windows protected your PC"
+
+It does that with new apps that have no paid certificate. Click **More info**, then **Run anyway**.
 
 ## Questions
 
