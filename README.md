@@ -9,8 +9,8 @@
 <p align="center"><b>FLSC was made with <a href="https://claude.com">Claude</a>. That is why it is completely free, and always will be.</b><br>No price. No trial. No account. No ads.</p>
 
 <p align="center">
-  <a href="pictures/flsc-clip.mp4"><img src="pictures/preview.gif" width="880" alt="Making a beat in FLSC, dropping in loops that match the tempo by themselves, and changing the speed while everything stays in time"></a>
-  <br><a href="pictures/flsc-clip.mp4">&#9654; Watch it with sound (39 seconds)</a>
+  <a href="https://cdn.jsdelivr.net/gh/Calcium2212/flsc@main/pictures/flsc-clip.mp4"><img src="pictures/preview.gif" width="880" alt="Making a beat in FLSC, dropping in loops that match the tempo by themselves, and changing the speed while everything stays in time"></a>
+  <br><a href="https://cdn.jsdelivr.net/gh/Calcium2212/flsc@main/pictures/flsc-clip.mp4">&#9654; Watch it with sound (39 seconds)</a>
 </p>
 
 ## Completely free. Always.
