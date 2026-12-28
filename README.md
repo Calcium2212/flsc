@@ -29,6 +29,14 @@ Every sound you add plays exactly as it is: its own speed, its own pitch, from s
 
 <p align="center"><img src="pictures/tempo.jpg" width="880" alt="The Tempo match window: a guitar loop goes from 100 to 124 BPM and is locked to the song"></p>
 
+## Take a song apart
+
+FLSC splits a finished song into the voice, the drums, the bass and everything else, each on its own track. The voice is taken out first, so hardly any of it is left in the other tracks. Listen to the parts one by one, then put them in your song or save them as files.
+
+It runs on your own computer, for free, as often as you like. The first time, FLSC downloads the splitter (314 MB). After that it works without internet, and your music never leaves your computer.
+
+<p align="center"><img src="pictures/splitter.jpg" width="880" alt="The song splitter: a song split into vocals, drums, bass and other, each on its own track in the Playlist"></p>
+
 ## Made for people who have never made music
 
 Ten short lessons begin with "what is a beat" and end with your own finished song. Point at any button and FLSC explains it in plain words. If you are stuck, it suggests beats, chords, basslines and melodies that fit together.
