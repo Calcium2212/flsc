@@ -13,8 +13,8 @@
 <p align="center"><b>FLSC was made with <a href="https://claude.com">Claude</a>. That is why it is completely free, and always will be.</b><br>No price. No trial. No account. No ads.</p>
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/Calcium2212/flsc@main/pictures/flsc-clip.mp4"><img src="pictures/preview.gif" width="880" alt="Making a beat in FLSC, dropping in loops that match the tempo by themselves, and changing the speed while everything stays in time"></a>
-  <br><a href="https://cdn.jsdelivr.net/gh/Calcium2212/flsc@main/pictures/flsc-clip.mp4">&#9654; Watch it with sound (39 seconds)</a>
+  <a href="https://cdn.jsdelivr.net/gh/Calcium2212/flsc@v1.2.0/pictures/flsc-clip.mp4"><img src="pictures/preview.gif" width="880" alt="Making a beat in FLSC, dropping in loops, locking them to the tempo with one click, and changing the speed while everything stays in time"></a>
+  <br><a href="https://cdn.jsdelivr.net/gh/Calcium2212/flsc@v1.2.0/pictures/flsc-clip.mp4">&#9654; Watch it with sound (41 seconds)</a>
 </p>
 
 ## Completely free. Always.
@@ -23,7 +23,9 @@ Making music should not start with a price tag. FLSC was made with Claude, so it
 
 ## Everything stays in time
 
-The hardest part of starting out is getting sounds to run at the same speed. FLSC does it for you. Drop in a loop, and it finds the speed, matches it to your song and keeps the pitch. Change the tempo later, even while it plays, and everything follows.
+The hardest part of starting out is getting sounds to run at the same speed. In FLSC it takes one click.
+
+Every sound you add plays exactly as it is: its own speed, its own pitch, from start to finish. When you want everything to fit together, click the lock next to the tempo. FLSC finds out how fast each sound is, matches them all to your song and keeps their pitch. Change the tempo later, even while it plays, and everything follows.
 
 <p align="center"><img src="pictures/tempo.jpg" width="880" alt="The Tempo match window: a guitar loop goes from 100 to 124 BPM and is locked to the song"></p>
 
@@ -45,7 +47,7 @@ Channel rack, Piano roll, Playlist and Mixer are where you expect them, with the
 | :---: | :---: |
 | <img src="pictures/windows.jpg" alt="FLSC on Windows"> | <img src="pictures/mac.jpg" alt="FLSC on a Mac"> |
 
-Songs you make on one open on the other. And if you like it bright, there is a light mode:
+Songs you make on one open on the other. Dark or light? You choose in the Options menu:
 
 <p align="center"><img src="pictures/light.jpg" width="880" alt="FLSC in light mode"></p>
 
@@ -53,7 +55,7 @@ Songs you make on one open on the other. And if you like it bright, there is a l
 
 - **29 loops, 32 instruments, 39 drum sounds and 13 effects.** FLSC makes every one of these sounds itself, so you can use them in any song, anywhere.
 - **Your own sounds.** Drag in WAV, MP3, M4A, FLAC, OGG or AIFF files, or take the sound from an MP4 or MOV video. Add a folder, and new files in it show up by themselves.
-- **Your voice.** Record yourself, and the take stays in time with the song.
+- **Your voice.** Record yourself while your song plays.
 - **Your keyboard.** Play notes on your computer keyboard or a MIDI keyboard.
 - **Your finished song.** Save it as a WAV file, as a small M4A to share, or as MIDI notes.
 
