@@ -91,7 +91,7 @@ It does that with new apps that have no paid certificate. Click **More info**, t
 
 **Is it really free?** Yes. There is no paid version, no subscription and no trial that runs out.
 
-**Do I need the internet?** Only to install and update FLSC. Making music works without it.
+**Do I need the internet?** Only to install and update FLSC, and once to download the song splitter if you want to use it. Making music works without it.
 
 **May I share FLSC?** Please do. You may use it and pass it on for free. You may not sell it.
 
